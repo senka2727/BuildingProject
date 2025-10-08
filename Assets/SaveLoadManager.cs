@@ -10,9 +10,8 @@ public class SaveLoadManager : MonoBehaviour
     [Space]
     [SerializeField][Tooltip("Сохранять игру автоматически каждую n секунд, если n секунд равно 0 то автосохранения не будет")] private float AutosaveEverySeconds = 0f;
     [Space]
-    [SerializeField] private BuildingCursor BuildingCursor;
-    [Space]
     [SerializeField] private bool saveGameEveryBuildingChange = true;
+    private BuildingCursor BuildingCursorComponent;
 
     private string SavePath;
 
@@ -71,7 +70,7 @@ public class SaveLoadManager : MonoBehaviour
 
         //Создаем здания
         foreach(var Building in PlayerBuildings){
-            BuildingCursor.CreateBuilding(Building.BuildingID, Building.Position);
+            BuildingGrid.Instance.CreateBuilding(Building.BuildingID, Building.Position);
         }
     }
 
