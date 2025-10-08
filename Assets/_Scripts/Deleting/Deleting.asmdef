@@ -1,0 +1,18 @@
+{
+    "name": "Deleting",
+    "rootNamespace": "",
+    "references": [
+        "GUID:75469ad4d38634e559750d17036d5f7c",
+        "GUID:1ca2dd2ded8df4d45b83a76f5e6d0092",
+        "GUID:2168c42b4d254df4b9a350d9d4c9ef87"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

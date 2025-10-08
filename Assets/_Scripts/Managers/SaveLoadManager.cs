@@ -11,7 +11,6 @@ public class SaveLoadManager : MonoBehaviour
     [SerializeField][Tooltip("Сохранять игру автоматически каждую n секунд, если n секунд равно 0 то автосохранения не будет")] private float AutosaveEverySeconds = 0f;
     [Space]
     [SerializeField] private bool saveGameEveryBuildingChange = true;
-    private BuildingCursor BuildingCursorComponent;
 
     private string SavePath;
 
