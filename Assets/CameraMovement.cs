@@ -31,7 +31,7 @@ public class CameraMovement : MonoBehaviour
         Difference = GetMousePosition() - transform.position;
         transform.position = Origin - Difference;
 
-        if(Vector2.Distance(transform.position, CameraStartPos) > MaxDistanceFromStartPos){
+        if(Mathf.Abs(transform.position.x - CameraStartPos.x) > MaxDistanceFromStartPos || Mathf.Abs(transform.position.y - CameraStartPos.y) > MaxDistanceFromStartPos){
             canDrag = false;
 
             StartCoroutine(ResetCanDragWithDelay(2f));

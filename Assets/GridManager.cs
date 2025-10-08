@@ -11,10 +11,6 @@ public class GridManager : MonoBehaviour
         else Destroy(this);
     }
 
-    // public void SpawnBlock(GameObject BlockPrefab, Vector2 RawCoords){
-    //     Instantiate(BlockPrefab, ConvertCoordToGrid(RawCoords), Quaternion.identity, BlocksParent);
-    // }
-
     public Vector2 ConvertCoordToGrid(Vector2 coord){
         float x = Mathf.Round(coord.x / GridFactor);
         float y = Mathf.Round(coord.y / GridFactor);
